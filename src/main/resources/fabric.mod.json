@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "nebulavisuals",
+  "version": "1.0.0",
+  "name": "NebulaVisuals",
+  "description": "Client-side PvP visual mod for Minecraft 1.21.11 (Fabric) with custom HUD, ClickGUI, friend hitboxes, and crystal explosion particle control.",
+  "authors": [
+    "max_xnos"
+  ],
+  "contact": {
+    "sources": "https://github.com/maxuta718/NebulaVisuals"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.nebulavisuals.NebulaVisualsClient"
+    ]
+  },
+  "mixins": [
+    "nebulavisuals.client.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
