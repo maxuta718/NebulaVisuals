@@ -4,6 +4,7 @@ import com.nebulavisuals.config.VisualSettings;
 import com.nebulavisuals.friend.FriendManager;
 import com.nebulavisuals.gui.NebulaClickGuiScreen;
 import com.nebulavisuals.hud.HudRenderer;
+import com.nebulavisuals.hud.PvpHudOverlay;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.fabricmc.fabric.api.client.keybinding.v1.KeyBindingHelper;
@@ -27,6 +28,7 @@ public class NebulaVisualsClient implements ClientModInitializer {
         FriendManager.addFriend("FriendNick");
 
         HudRenderCallback.EVENT.register(HudRenderer::render);
+        HudRenderCallback.EVENT.register(PvpHudOverlay::render);
 
         openMenuKey = KeyBindingHelper.registerKeyBinding(new KeyBinding(
                 "key.nebulavisuals.open_menu",
