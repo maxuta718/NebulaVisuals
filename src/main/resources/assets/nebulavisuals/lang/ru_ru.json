@@ -1,0 +1,12 @@
+{
+  "category.nebulavisuals.main": "NebulaVisuals",
+  "key.nebulavisuals.open_menu": "Открыть меню (ClickGUI)",
+  "screen.nebulavisuals.clickgui": "NebulaVisuals",
+  "module.nebulavisuals.friend_hitboxes": "Friend Hitboxes",
+  "module.nebulavisuals.no_crystal_particles": "No Crystal Particles",
+  "module.nebulavisuals.target_hud": "TargetHUD",
+  "module.nebulavisuals.potion_effects": "Potion Effects",
+  "module.nebulavisuals.hit_color": "HitColor",
+  "module.nebulavisuals.jump_circles": "JumpCircles",
+  "module.nebulavisuals.keystrokes": "Keystrokes"
+}
