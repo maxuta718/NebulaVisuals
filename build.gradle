@@ -19,6 +19,8 @@ repositories {
 
 loom {
     splitEnvironmentSourceSets()
+    downloadJavadoc = false
+    downloadSources = false
 
     mods {
         "nebulavisuals" {
